@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Backup & Restore</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body{
+    background:#f4f8fb;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.header-box{
+    background:#fff;
+    padding:20px 25px;
+    border-radius:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.backup-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+
+    transition:.3s;
+}
+
+.backup-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.icon{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:40px;
+
+    margin-bottom:20px;
+}
+
+.blue{
+    background:#eaf2ff;
+    color:#0d6efd;
+}
+
+.green{
+    background:#e9fff0;
+    color:#198754;
+}
+
+.orange{
+    background:#fff2df;
+    color:#fd7e14;
+}
+
+.table-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.table-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:15px;
+}
+
+.table thead{
+
+    background:#e8f8ff;
+}
+
+.table thead th{
+
+    padding:15px;
+}
+
+.btn{
+
+    border-radius:10px;
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container-fluid p-4">
+    
+
+    <!-- Header -->
+
+    <div class="header-box">
+
+        <div>
+            <h4>
+                <i class="bi bi-cloud-check"></i>
+                Backup & Restore
+            </h4>
+        </div>
+
+         <a href="dash.html" class="btn btn-outline-primary rounded-pill px-4">
+        <i class="fa-solid fa-arrow-left me-2"></i>
+        Back 
+    </a>
+
+    </div>
+
+    <!-- Cards -->
+
+    <div class="row mt-4 g-4">
+
+        <div class="col-lg-4">
+
+            <div class="backup-card">
+
+                <div class="icon blue">
+                    <i class="bi bi-cloud-plus"></i>
+                </div>
+
+                <h5>Create Backup</h5>
+
+                <p>Generate complete database backup</p>
+
+                <button class="btn btn-primary">
+                    Create Backup
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+
+            <div class="backup-card">
+
+                <div class="icon green">
+                    <i class="bi bi-arrow-clockwise"></i>
+                </div>
+
+                <h5>Restore Backup</h5>
+
+                <p>Restore database from backup file</p>
+
+                <button class="btn btn-success">
+                    Restore
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+
+            <div class="backup-card">
+
+                <div class="icon orange">
+                    <i class="bi bi-cloud-upload"></i>
+                </div>
+
+                <h5>Upload Backup</h5>
+
+                <p>Upload backup file</p>
+
+                <input
+                    type="file"
+                    class="form-control mb-3">
+
+                <button class="btn btn-warning text-white">
+                    Upload
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Table -->
+
+    <div class="table-card mt-4">
+
+        <div class="table-header">
+
+            <h5>Available Backups</h5>
+
+            <button class="btn btn-outline-primary">
+                Refresh
+            </button>
+
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table align-middle">
+
+                <thead>
+
+                    <tr>
+                        <th>Filename</th>
+                        <th>Size</th>
+                        <th>Created</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            clinic_backup_2026.sql
+                        </td>
+
+                        <td>
+                            1.2 MB
+                        </td>
+
+                        <td>
+                            18-Jun-2026
+                        </td>
+
+                        <td>
+
+                            <button class="btn btn-info btn-sm">
+                                <i class="bi bi-download"></i>
+                            </button>
+
+                            <button class="btn btn-success btn-sm">
+                                <i class="bi bi-arrow-repeat"></i>
+                            </button>
+
+                            <button class="btn btn-danger btn-sm">
+                                <i class="bi bi-trash"></i>
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
